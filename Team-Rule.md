@@ -3,10 +3,9 @@
 
 꾸준한 소통 필수!
 * 매일 미팅
-  - 오전 10시 짧은 회의
+  - 오전 10시 하루 계획 짧게 git Issues [daily] 
   - 오전 10시 ~ 오후 6시 라운지 채널
-  - 저녁 6시 코드 리뷰
-  - 저녁 9시 머지
+  - 오후 1시 짧은 디스코드 미팅 (팀장 머지)
 * 태도 점검
   - 욕하지 않기
   - 짜증내지 않기
@@ -25,15 +24,15 @@
 <br>
 
 #### 커밋 메시지 명령리스트
-* build : build system이나 외부의존성 npm 등에 변경이 있을떄.
-* ci : CI configuration  files 와 script에 변경이 생겼을때.
-* docs : documentation에만 변경이 생겼을때.
-* feat : new feature 이 생겼을떄
+* build : build system이나 외부의존성 npm 등에 변경이 있을때
+* ci : CI configuration files 와 script에 변경이 생겼을때
+* docs : documentation에만 변경이 생겼을때
+* feat : new feature 이 생겼을때 (새 기능이 생겼을 때)
 * fix : bug fix 됬을때
 * perf : 코드의 퍼포먼스가 높아졌을때
 * refactor : fix 나 feat이 아닌데 리팩토링으로 코드를 수정했을때
-* style : while-space, formatting, missing semi-colnes 등 코드의 의미에 영향을 미치지 않는 변화가 생겼을떄.
-* test : 누락된 테스트를 추가하거나 기존의 테스트를 correcting 하는것.<br>
+* style : while-space, formatting, missing semi-colnes 등 코드의 의미에 영향을 미치지 않는 변화가 생겼을때
+* test : 누락된 테스트를 추가하거나 기존의 테스트를 correcting 하는것<br>
 
 `git commit -m ‘fix : some error fixed’`
 
@@ -43,23 +42,11 @@
 따로 package manager은 사용하지 않겠습니다. 추후에 변경될수있음.
 
 주요 규칙
-* space는 두 칸, 탭 사용 x
 * 오직 single quote만 사용, 템플릿 리터럴은 표현식 사용할때만 사용하세요.
 * var 는 사용하지 않습니다.
 * 키워드 다음엔 스페이스 하나를 띄워주세요.
 * function 생성할때 가급적이면 화살표함수로 작성하는것을 지향해주세요.
 * 세미콜론은 항상 붙혀주세요.
-
-## 브랜치 이름과 형식 및 머지
-
-main : 최종 프로젝트 결과.
-
-dev : 모든 작업은 Dev branch 에서 이루어집니다.
-
-feature/~기능 : 기능에 변경이 있을시에는, dev Branch 에서 checkout 통해 feature/~기능 branch 를 따로 만든다.<br>
-`ex) feature/LandingPage, feature/LadingRouter... 이런식으로`
-
-머지는 1. dev Branch 에서 해주고, 2. 오후 9시 main branch 에서 dev branch 머지.
 
 ## PR 형식
 
@@ -104,18 +91,8 @@ ex) 베이스 브랜치에 포함되기 위한 코드는 모두 정상적으로 
 ### 상세 내용
 ex) Github 소셜 로그인 기능이 필요합니다.
 
-### 예상 소요 시간
-- [ ] `0.5h`
-- [ ] `1h`
-- [ ] `1.5h`
-- [ ] `2h`
-- [ ] `2.5h`
-- [ ] `3h`
-
 ### 라벨
-- 예상 소요 시간: `E: 1h`
 - 그룹: `client`, `server`
-- 긴급도: `High`, `Middle`, `Low`
 
 </code></pre>
 
