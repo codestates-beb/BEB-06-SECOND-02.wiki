@@ -1,1 +1,3 @@
-Welcome to the BEB-06-SECOND-02 wiki!
+
+
+## 안녕하세요! TAKO 입니다.
