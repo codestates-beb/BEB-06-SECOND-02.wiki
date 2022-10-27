@@ -1,4 +1,4 @@
-# Angry Cactus 규칙
+# 타코야끼 규칙
 ## Discord 규칙
 
 꾸준한 소통 필수!
