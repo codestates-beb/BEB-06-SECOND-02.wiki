@@ -6,7 +6,7 @@
 <summary>팀장 김영아</summary>
 
 
-+ Github address: 
++ Github address: [Ellie-kang](https://github.com/Ellie-kang)
 + Position: 
 + Stack : 
 + Contributons : 
@@ -62,7 +62,7 @@
 
 <summary>조원 박희인</summary>
 
-+ Github address: 
++ Github address: [Heein-Park](https://github.com/Heein-Park)
 + Position: 
 + Stack : 
 + Contributons : 
@@ -90,7 +90,7 @@
 <summary>조원 홍찬우</summary>
 
 
-+ Github address: 
++ Github address: [HCW-code](https://github.com/HCW-code)
 + Position: 
 + Stack : 
 + Contributons : 
