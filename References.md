@@ -18,5 +18,4 @@ wireFrame :  https://www.figma.com/file/0iQ2Dv1skFhh4QA14lkaUR/%EC%99%80%EC%9D%B
 사진: https://www.pexels.com/ko-kr/search/%EB%8F%84%EC%BF%84/<br>
 깃헙 뱃지 : https://michaelcurrin.github.io/badge-generator/#/generic<br>
 
-smartContract : https://ipfs.so/ipfs/bafyreifd6r24r775g4ypcoyxhbtdbsaq6p2wborvgo7ucgcddqnzaljmga/metadata.json<br>
-https://docs.openzeppelin.com/contracts/4.x/wizard<br>
+smartContract : https://docs.openzeppelin.com/contracts/4.x/wizard<br>
