@@ -91,22 +91,22 @@
 
 
 + Github address: [HCW-code](https://github.com/HCW-code)
-+ Position: 
-+ Stack : 
++ Position: BackEnd, Contract
++ Stack : node.js, web3, react
 + Contributons : 
- - **Basic**
-    - 
-    - 
-    - 
-    - 
-    - 
+  - **Basic**
+    - Wireframe
+    - Flowchart
+    - Testnet
   - **Front**
-    - 
-    - 
-    - 
-    - 
+    - login, signup modal
+    - wrtiePage, detailPage
+    - accountPage Opensea API
   - **Back**
-    - 
-    - 
-    - 
+    - build server
+    - build API
+    - token transaction
+    - cookie
+  - **Contract**
+    - using only owner(server)
 </details>
