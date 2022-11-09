@@ -35,22 +35,22 @@
 
 
 + Github address: [EthanKIMHG](https://github.com/EthanKIMHG)
-+ Position: 
-+ Stack : 
++ Position: Front, SmartContract
++ Stack : React, Material Design, node.js, web3, 
 + Contributons : 
   - **Basic**
-    - 
-    - 
+    - github wiki 관리
+    - Flowchart, Wireframe
     - 
     - 
   - **Front**
-    - 
-    - 
-    - 
+    - accountpage, mainpage, 
+    - minting
+    - articles, 
     - 
   - **Back**
-    - 
-    - 
+    - mint router
+    - web3 contract
     - 
     - 
 
