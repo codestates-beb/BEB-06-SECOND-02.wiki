@@ -7,24 +7,18 @@
 
 
 + Github address: [Ellie-kang](https://github.com/Ellie-kang)
-+ Position: 
-+ Stack : 
++ Position: Team Leader, Front
++ Stack : node.js, web3, react, Material Design
 + Contributons : 
   - **Basic**
-    - 
-    - 
-    - 
-    - 
+    - github Repo 관리
+    - Wireframe
+    - Flowchart
   - **Front**
-    - 
-    - 
-    - 
-    - 
-  - **Back**
-    - 
-    - 
-    - 
-    - 
+    - Article
+    - Comments, Like
+    - Footer, Header
+    - MainPage
 
 </details>
 
