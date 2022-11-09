@@ -3,7 +3,7 @@
 토글을 클릭해주세요!
 
 <details>
-<summary>팀장 김영아</summary>
+<summary>팀장 강영아</summary>
 
 
 + Github address: [Ellie-kang](https://github.com/Ellie-kang)
