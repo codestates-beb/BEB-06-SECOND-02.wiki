@@ -8,9 +8,19 @@ Local Server을 사용하고, http 를 사용하기때문에
 
 ## APIs
 
+### users
+`GET: /, /refresh` <br>
+`POST: /login, /signup`<br>
+`PATCH: /uploadProfile`<br>
 
-`GET: /articles`
+### articles
+`GET: /, /:id`<br>
+`POST: /write, /comment` <br>
+`PATCH: /like` <br>
+`DELETE: /comment/:id`<br>
 
-`POST: /login, /signup, /write`
+### regions
+`GET: / `<br>
 
-... 추가예정
+### web3
+`POST: /userSend, /mint`
