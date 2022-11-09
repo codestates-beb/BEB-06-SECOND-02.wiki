@@ -41,7 +41,7 @@
   - **Basic**
     - github wiki 관리
     - Flowchart, Wireframe
-    - 
+    - DB schema
     - 
   - **Front**
     - accountpage, mainpage, 
